@@ -20,3 +20,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bogoware.github.io/Monads/sitemap-index.xml
+Sitemap: https://bogoware.github.io/Localization/sitemap-index.xml
